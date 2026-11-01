@@ -114,5 +114,10 @@ namespace Filuet.Infrastructure.Abstractions.Enums
         /// </summary>
         [Code("CardReaderIssue")]
         CardReaderIssue = 26,
+        /// <summary>
+        /// Indicates a card reader malfunction.
+        /// </summary>
+        [Code("OrderParserReport")]
+        OrderParserReport = 27,
     }
 }
